@@ -60,10 +60,25 @@ install_srb2k() {
 	install_flatpak
 	flatpak install -y flathub org.srb2.SRB2Kart
 }
+install_xwallpaper() {
+	install build-essential autoconf automake pkgconf git \
+		libpixman-1-dev libxcb1-dev libxcb-util-dev libxcb-image0-dev libxcb-randr0-dev \
+		libpng-dev libjpeg-dev libxpm-dev libseccomp-dev
+	build_dir=$(mktemp -d)
+	git clone --depth 1 --branch v0.7.6 https://github.com/stoeckmann/xwallpaper.git "$build_dir"
+	(
+		cd "$build_dir" &&
+		./autogen.sh &&
+		./configure &&
+		make &&
+		make install
+	)
+	rm -rf "$build_dir"
+}
 
 #Application Configurations
 configure_i3() {
-	install xorg xbindkeys xwallpaper #Setup Wallpaper
+	install xorg xbindkeys
 	$syncfiles push i3
 	$syncfiles push xbindkeys
 

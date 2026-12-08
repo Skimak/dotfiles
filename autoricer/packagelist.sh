@@ -8,8 +8,22 @@ label xserver
 label libinput
     aliases xserver-xorg-input-libinput xorg-x11-drv-libinput xf86-input-libinput
 
-label dejavu
-    aliases fonts-dejavu-core dejavu-sans-mono-fonts ttf-dejavu
+label noto
+    aliases fonts-noto-core google-noto-sans-fonts noto-fonts
+
+label noto-emoji
+    aliases fonts-noto-color-emoji google-noto-color-emoji-fonts noto-fonts-emoji
+
+label noto-cjk
+    aliases fonts-noto-cjk google-noto-sans-cjk-fonts noto-fonts-cjk
+
+label noto-symbols
+    aliases fonts-noto-core google-noto-sans-symbols-fonts noto-fonts
+
+label noto-symbols2
+    aliases fonts-noto-core google-noto-sans-symbols-2-fonts noto-fonts
+
+label xwallpaper
 
 label i3status
 
@@ -20,7 +34,7 @@ category Main
 	# Desktop Environment
 	label i3
 		aliases i3-wm i3
-		deps xinit xserver dejavu i3status dmenu
+		deps xinit xserver noto noto-emoji noto-cjk noto-symbols noto-symbols2 xwallpaper i3status dmenu
 	label xscreensaver
 	label flameshot
 	label nautilus
