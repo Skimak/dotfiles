@@ -174,7 +174,7 @@ bindsym $mod+r mode "resize"
 		exec xbindkeys
 		exec /mnt/2tb/Documents/Rice/scripts/fixmouse.sh
 		exec quiterss
-		exec xwallpaper --tile /home/skim/Pictures/wallpapers/forest.png 
+		exec --no-startup-id xwallpaper --daemon --tile /home/skim/Pictures/wallpapers/forest.png
 		exec flameshot
 	    exec xscreensaver
 		#exec --no-startup-id volti
@@ -184,10 +184,6 @@ bindsym $mod+r mode "resize"
 		exec /home/skim/Programs/Telegram/Telegram
 
 	#Display
-		#Position of monitors
-			exec --no-startup-id xrandr --output HDMI-A-0 --mode 1920x1080 --right-of eDP --primary
-			exec --no-startup-id xrandr --output eDP --mode 1680x1050
-
 		#Brightness and bluelight
 			bindsym $mod+Shift+n exec xsct 3000
 			bindsym $mod+Shift+m exec xsct 0
