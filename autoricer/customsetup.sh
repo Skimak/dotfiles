@@ -61,9 +61,6 @@ install_srb2k() {
 	flatpak install -y flathub org.srb2.SRB2Kart
 }
 install_xwallpaper() {
-	install build-essential autoconf automake pkgconf git \
-		libpixman-1-dev libxcb1-dev libxcb-util-dev libxcb-image0-dev libxcb-randr0-dev \
-		libpng-dev libjpeg-dev libxpm-dev libseccomp-dev
 	build_dir=$(mktemp -d)
 	git clone --depth 1 --branch v0.7.6 https://github.com/stoeckmann/xwallpaper.git "$build_dir"
 	(
