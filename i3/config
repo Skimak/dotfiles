@@ -173,7 +173,6 @@ bindsym $mod+r mode "resize"
 		exec cbatticon -i symbolic
 		exec xbindkeys
 		exec /mnt/2tb/Documents/Rice/scripts/fixmouse.sh
-		exec quiterss
 		exec --no-startup-id xwallpaper --daemon --tile ~/Pictures/wallpapers/forest.png
 		exec flameshot
 	    exec xscreensaver

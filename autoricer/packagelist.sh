@@ -93,7 +93,6 @@ category Main
 	label firefox
 		aliases firefox firefox-esr
 	label chromium
-	label quiterss
 
 	# Audio
 	label qpwgraph
