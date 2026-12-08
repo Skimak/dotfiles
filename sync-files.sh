@@ -12,6 +12,7 @@ files=(
 	"i3			weather_i3status.sh			$USER_HOME/.config/i3/			./i3/"
 	"i3			move-cursor-to-focused.sh	$USER_HOME/.config/i3/			./i3/"
 	"i3			config 						$USER_HOME/.config/i3/			./i3/"
+	"i3			.xinitrc					$USER_HOME/						./i3/"
 	"bash		.bashrc 					$USER_HOME/						./"
 	"vim		.vimrc						$USER_HOME/						./"
 	"xbindkeys	.xbindkeysrc				$USER_HOME/						./"
