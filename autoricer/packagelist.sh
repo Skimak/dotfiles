@@ -8,11 +8,19 @@ label xserver
 label libinput
     aliases xserver-xorg-input-libinput xorg-x11-drv-libinput xf86-input-libinput
 
+label dejavu
+    aliases fonts-dejavu-core dejavu-sans-mono-fonts ttf-dejavu
+
+label i3status
+
+label dmenu
+    aliases suckless-tools dmenu dmenu
+
 category Main
 	# Desktop Environment
 	label i3
 		aliases i3-wm i3
-		deps xinit xserver
+		deps xinit xserver dejavu i3status dmenu
 	label xscreensaver
 	label flameshot
 	label nautilus
